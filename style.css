@@ -1,0 +1,18 @@
+/* Ce bloc cible toute la page (le corps) */
+body {
+    background-color: #f4f4f9; /* Une couleur de fond gris clair */
+    font-family: Arial, sans-serif; /* Une police plus moderne */
+    text-align: center; /* On centre tout le texte */
+}
+
+/* Ce bloc cible uniquement le grand titre */
+h1 {
+    color: #2c3e50; /* Un bleu très foncé */
+    margin-top: 50px; /* On ajoute de l'espace au-dessus du titre */
+}
+
+/* Ce bloc cible uniquement le lien */
+a {
+    color: #e74c3c; /* Un rouge vif */
+    text-decoration: none; /* On enlève le soulignement par défaut */
+}
