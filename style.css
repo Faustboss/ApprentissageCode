@@ -16,3 +16,11 @@ a {
     color: #e74c3c; /* Un rouge vif */
     text-decoration: none; /* On enlève le soulignement par défaut */
 }
+/* blabla */ 
+/* Rend l'image adaptative (responsive) */
+img {
+    max-width: 100%; /* L'image ne dépassera jamais la largeur de l'écran */
+    height: auto; /* Conserve les proportions naturelles */
+    border-radius: 10px; /* Ajoute des bords légèrement arrondis pour l'esthétique */
+    margin-top: 20px; /* Ajoute de l'espace au-dessus de l'image */
+}
